@@ -1,6 +1,7 @@
 # Proyecto Ecommerce Básico
 
-Este es un proyecto de frontend para una tienda en línea simple. Permite a los usuarios ver productos, buscar un artículo específico, agregarlo a un carrito de compras y ver el contenido del carrito.
+Este es un proyecto de frontend para una tienda en línea simple como parte del Trabajo práctico final de la materia Desarrollo de sistemas web Frontend de la carrera Tecnicatura Superior en Desarrollo de Software. 
+Permite a los usuarios ver productos, buscar un artículo específico, agregarlo a un carrito de compras y ver el contenido del carrito.
 
 ## Características
 
