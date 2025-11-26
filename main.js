@@ -1,21 +1,7 @@
 
-// Función para agregar un producto al carrito
-function agregarAlCarrito(producto) {
-  // Obtenemos el carrito actual de localStorage o creamos un array vacío
-  let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
 
-  // Comprobamos si el producto ya está en el carrito para no duplicarlo
-  if (!carrito.find(item => item.id === producto.id)) {
-    carrito.push(producto);
-    // Guardamos el carrito actualizado en localStorage
-    localStorage.setItem('carrito', JSON.stringify(carrito));
-    alert('¡Producto agregado al carrito!');
-  } else {
-    alert('Este producto ya está en tu carrito.');
-  }
-}
 
-// Código para la página principal (index.html)
+// Código para la pagina index.html
 if (document.getElementById('productos')) {
   fetch('https://fakestoreapi.com/products')
     .then(response => {
@@ -87,6 +73,22 @@ if (filtrarForm) {
         contenedor.innerHTML = `<p>Ocurrió un error al realizar la búsqueda.</p>`;
       });
   });
+}
+
+// Función para agregar un producto al carrito
+function agregarAlCarrito(producto) {
+  // Obtenemos el carrito actual de localStorage o creamos un array vacío
+  let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+  // Comprobamos si el producto ya está en el carrito para no duplicarlo
+  if (!carrito.find(item => item.id === producto.id)) {
+    carrito.push(producto);
+    // Guardamos el carrito actualizado en localStorage
+    localStorage.setItem('carrito', JSON.stringify(carrito));
+    alert('¡Producto agregado al carrito!');
+  } else {
+    alert('Este producto ya está en tu carrito.');
+  }
 }
 
 // Código para la página del carrito (carrito.html)

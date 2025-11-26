@@ -107,14 +107,14 @@ a{
     
 }
 
-/* Estilos para la página de filtrar producto */
+/* Estilos para la página de filtar producto */
 #productoFiltrado {
     display: flex;
     justify-content: center;
     margin-top: 20px;
 }
 
-/* Estilos para la página del carrito */
+/* Estilos para la pagina del carrito */
 #carrito-container {
     max-width: 800px;
     margin: 20px auto; 
@@ -153,7 +153,7 @@ a{
     padding-top: 20px;
 }
 
-/* Estilos para la página de contacto */
+/* Estilos para la página de contact */
 .contact-container {
     max-width: 600px;
     margin: 20px auto;
